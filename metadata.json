@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "yves@infothek.be",
+                "Name": "Yves Vanlerberghe"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Display a value from an MQTT topic",
+        "Icon": "network-wireless",
+        "Id": "org.kde.plasma.mqttvaluemonitor",
+        "License": "GPL-2.0+",
+        "Name": "MQTT Value Monitor"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

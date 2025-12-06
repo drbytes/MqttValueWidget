@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <entry name="mqttServer" type="String">
+      <default>localhost</default>
+    </entry>
+    <entry name="mqttPort" type="Int">
+      <default>1883</default>
+    </entry>
+    <entry name="mqttTopic" type="String">
+      <default>test/topic</default>
+    </entry>
+    <entry name="jsonKey" type="String">
+      <default></default>
+    </entry>
+    <entry name="labelText" type="String">
+      <default></default>
+    </entry>
+    <entry name="valueSuffix" type="String">
+      <default></default>
+    </entry>
+    <entry name="mqttUsername" type="String">
+      <default></default>
+    </entry>
+    <entry name="mqttPassword" type="String">
+      <default></default>
+    </entry>
+    <entry name="fontFamily" type="String">
+      <default></default>
+    </entry>
+    <entry name="fontSize" type="Int">
+      <default>12</default>
+    </entry>
+    <entry name="fontBold" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="valueFontSize" type="Int">
+      <default>12</default>
+    </entry>
+    <entry name="valueFontBold" type="Bool">
+      <default>false</default>
+    </entry>
+  </group>
+
+</kcfg>
